@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Light sleep and session preview",
+    "description": "Choose a timer and mode in Settings → General → Background idle. By default only the hidden, idle chat view sleeps and it returns on wake. Optional reload loses scroll position. Right-click a session for excerpts from up to three recent turns when an outline is available."
+  }
+}

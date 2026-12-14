@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="idle-crescent" x1="9" y1="9" x2="23" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#70ABEE"/>
+      <stop offset="1" stop-color="#6056CF"/>
+    </linearGradient>
+  </defs>
+  <path d="M17 7a11 11 0 0 0-7 18l-.7 4.1q-.12.9.72.55l4.12-1.77A11 11 0 0 0 28.7 20C20.2 24.5 12.3 15.7 17 7Z" fill="url(#idle-crescent)"/>
+  <path d="M23.5 6.5c.6 3.3 1.7 4.4 5 5-3.3.6-4.4 1.7-5 5-.6-3.3-1.7-4.4-5-5 3.3-.6 4.4-1.7 5-5Z" fill="#659DE7"/>
+</svg>
