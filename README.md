@@ -1,6 +1,6 @@
 # dsh-idle-unload · 后台轻休眠与会话预览
 
-纯客户端插件，按 DSH Desktop `0.2.2-rc.5` 的接口实现。**默认不刷新页面**，不改 Host、DSH 核心、皮肤或会话日志，不需要 Electron 桥。
+纯客户端插件，按 DSH Desktop `0.3.0-rc.2` 的客户端接口核对过，也适用于 `0.2.2-rc.5` 起的版本。**默认不刷新页面**，不改 Host、DSH 核心、皮肤或会话日志，不需要 Electron 桥。
 
 ## 为什么
 
@@ -94,7 +94,7 @@ node --test
 
 ## 兼容性
 
-按 DSH Desktop `0.2.2-rc.5` 的客户端接口实现，依赖 `conversation.composer.dock`、`settings.general.item`、`sidebar.workspaces.session.menu.item`、`shell.overlay` 与 `main` 这几个槽位，以及 `sessions` / `uiSession` / `conversation` / `layout` 客户端服务。DSH 升级后这些契约若变化，插件会退回“不动作”而不是报错：所有读取都包在 try/catch 里，失败即视为“状态不可用”。
+按 DSH Desktop `0.3.0-rc.2` 的客户端接口核对过（0.2.2-rc.5 起可用），依赖 `conversation.composer.dock`、`settings.general.item`、`sidebar.workspaces.session.menu.item`、`shell.overlay` 与 `main` 这几个槽位，以及 `sessions` / `uiSession` / `conversation` / `layout` 客户端服务。0.3.0 给 list slot 的每项加了 `[data-slot-item]` 行根，本插件不依赖槽位出口的直接子元素，所以不受影响。DSH 升级后这些契约若变化，插件会退回“不动作”而不是报错：所有读取都包在 try/catch 里，失败即视为“状态不可用”。
 
 ## 许可
 
