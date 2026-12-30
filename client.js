@@ -515,7 +515,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots', 'layout', 'locale', 'sessions', 'uiSession', 'uiWorkspace', 'conversation', 'connection', 'remote', 'remote.session'],
+      inject: ['slots', 'layout', 'locale', 'sessions', 'uiSession', 'uiWorkspace', 'conversation', 'connection', 'remote', 'remote:session'],
       apply(ctx) {
         if (window.dshIdleUnload) return;
         const runtime = install(ctx);
